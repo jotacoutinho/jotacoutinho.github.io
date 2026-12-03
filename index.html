@@ -1,60 +1,516 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="This was build using Flutter for Web!">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="Jota's Contact Info">
-  <meta name="theme-color" content="#082b54">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>João Pedro Coutinho — Engineering Manager · Staff iOS Software Engineer</title>
+  <meta name="description" content="João Pedro (Jota) Coutinho: Staff iOS Engineer and Engineering Manager with 9+ years of experience. Swift, SwiftUI, architecture, AI-assisted development, and leadership of 30+ engineers. Worked on Disney+, ABC News and Intuit. Open to new opportunities.">
+  <meta name="author" content="João Pedro Coutinho">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jotacoutinho.github.io/">
+  <link rel="alternate" hreflang="en" href="https://jotacoutinho.github.io/?lang=en">
+  <link rel="alternate" hreflang="pt-BR" href="https://jotacoutinho.github.io/?lang=pt">
+  <link rel="alternate" hreflang="x-default" href="https://jotacoutinho.github.io/">
+  <link rel="alternate" type="application/json" href="resume.json" title="JSON Resume">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="LLM-friendly profile">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="João Pedro Coutinho — Engineering Manager · Staff iOS Software Engineer">
+  <meta property="og:description" content="João Pedro (Jota) Coutinho: Staff iOS Engineer and Engineering Manager with 9+ years of experience. Swift, SwiftUI, architecture, AI-assisted development, and leadership of 30+ engineers. Worked on Disney+, ABC News and Intuit. Open to new opportunities.">
+  <meta property="og:url" content="https://jotacoutinho.github.io/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:image" content="https://jotacoutinho.github.io/images/avatar-320.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Jota's Contact Info</title>
   <link rel="manifest" href="manifest.json">
-
   <script>
-    // The value below is injected by flutter build, do not touch.
-    var serviceWorkerVersion = '3396216179';
+    // Pick language and motion preference before first paint (no flash).
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search).get('lang'), s = null;
+      try { s = localStorage.getItem('lang'); } catch (e) {}
+      var l = q || s || ((navigator.languages && navigator.languages[0]) || navigator.language || 'en');
+      l = /^pt/i.test(l) ? 'pt' : 'en';
+      d.dataset.lang = l; d.lang = l === 'pt' ? 'pt-BR' : 'en';
+      var m = null; try { m = localStorage.getItem('motion'); } catch (e) {}
+      if (m === 'reduce' || (m === null && matchMedia('(prefers-reduced-motion: reduce)').matches)) d.classList.add('reduce-motion');
+      d.classList.add('js');
+    })();
   </script>
-  <!-- This script adds the flutter initialization JS code -->
-  <script src="flutter.js" defer></script>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://jotacoutinho.github.io/","inLanguage":["en","pt-BR"],"mainEntity":{"@type":"Person","name":"João Pedro Coutinho","alternateName":"Jota Coutinho","jobTitle":["Engineering Manager","Staff iOS Software Engineer"],"description":"Software engineer with 9+ years of experience, focused on iOS, including 2 years as an Engineering Manager leading 30+ engineers (around 20 at a time). Tech lead and engineer on projects for international clients such as Disney+, ABC News and Intuit. Combines technical and people leadership: app architecture, UIKit-to-SwiftUI modernization, AI applied to software development, hiring, career development, and close work with stakeholders to turn business needs into technical solutions.","email":"mailto:jpscoutinho94@gmail.com","url":"https://jotacoutinho.github.io/","image":"https://jotacoutinho.github.io/images/avatar-320.png","sameAs":["https://www.linkedin.com/in/jotacoutinho/","https://github.com/jotacoutinho"],"address":{"@type":"PostalAddress","addressLocality":"Porto Alegre","addressRegion":"RS","addressCountry":"BR"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universidade Federal do Rio Grande do Sul (UFRGS)"},"hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"B.S. in Computer Engineering"},"knowsAbout":["Software architecture","Swift","SwiftUI","UIKit","Clean Swift","OpenAPI","Server-driven UI","Analytics","Codebase modernization","People management","Career development & mentoring","Hiring & onboarding","Leading other leaders","Scoping & estimation","AI harnesses for development","Agents, rules & skills","Engineering-standards docs","Client-facing work","Requirements gathering","Business-to-tech translation","Business development"],"knowsLanguage":[{"@type":"Language","name":"Portuguese","alternateName":"pt"},{"@type":"Language","name":"English","alternateName":"en"},{"@type":"Language","name":"Spanish","alternateName":"es"},{"@type":"Language","name":"German","alternateName":"de"},{"@type":"Language","name":"Japanese","alternateName":"ja"}],"worksFor":{"@type":"Organization","name":"South System"},"hasOccupation":[{"@type":"Occupation","name":"iOS Developer","startDate":"2026-08","description":"South System (client: Banco Mercantil)"},{"@type":"Occupation","name":"Staff Software Engineer","startDate":"2024-05","endDate":"2026-07","description":"ArcTouch"},{"@type":"Occupation","name":"Engineering Manager","startDate":"2022-07","endDate":"2024-07","description":"ArcTouch"},{"@type":"Occupation","name":"Senior Software Engineer","startDate":"2022-01","endDate":"2022-07","description":"ArcTouch (client: Disney (DMED) @ ABC News)"},{"@type":"Occupation","name":"Software Engineer II","startDate":"2021-02","endDate":"2021-12","description":"HypeFlame (Agi)"},{"@type":"Occupation","name":"iOS Developer","startDate":"2020-02","endDate":"2021-02","description":"DX.CO (4All group)"},{"@type":"Occupation","name":"iOS Developer","startDate":"2019-06","endDate":"2020-02","description":"4All"},{"@type":"Occupation","name":"iOS, Android & PHP Developer","startDate":"2017-05","endDate":"2019-05","description":"i9 Access"}]}}</script>
 </head>
 <body>
-  <script>
-    window.addEventListener('load', function(ev) {
-      // Download main.dart.js
-      _flutter.loader.loadEntrypoint({
-        serviceWorker: {
-          serviceWorkerVersion: serviceWorkerVersion,
-        }
-      }).then(function(engineInitializer) {
-        return engineInitializer.initializeEngine();
-      }).then(function(appRunner) {
-        return appRunner.runApp();
-      });
-    });
-  </script>
+  <div class="controls" role="group" aria-label="Language / Idioma">
+    <button type="button" class="ctl" data-set-lang="en" lang="en" aria-label="English">EN</button>
+    <button type="button" class="ctl" data-set-lang="pt" lang="pt-BR" aria-label="Português">PT</button>
+    <button type="button" class="ctl ctl-motion" data-motion
+      data-label-en-on="Reduce motion" data-label-en-off="Allow motion"
+      data-label-pt-on="Reduzir animações" data-label-pt-off="Permitir animações">
+      <span aria-hidden="true">◐</span><span class="visually-hidden motion-label">Reduce motion</span>
+    </button>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="lang-block" data-lang-block="en" lang="en">
+    <a class="skip-link" href="#en-main">Skip to main content</a>
+    <header class="site-header">
+      <nav aria-label="Main">
+        <a class="brand" href="#en-top">Jota Coutinho</a>
+        <ul class="nav-links" role="list"><li><a href="#en-profile">Profile</a></li><li><a href="#en-projects">Projects</a></li><li><a href="#en-skills">Skills</a></li><li><a href="#en-experience">Experience</a></li><li><a href="#en-education">Education</a></li><li><a href="#en-contact">Contact</a></li></ul>
+      </nav>
+    </header>
+
+    <main id="en-main" tabindex="-1" itemscope itemtype="https://schema.org/Person">
+      <section class="hero" id="en-top" aria-labelledby="en-name">
+        <div class="hero-inner">
+          <div class="avatar"><img src="images/avatar-320.webp" srcset="images/avatar-320.webp 1x, images/avatar-640.webp 2x" width="320" height="360" alt="Photo of João Pedro Coutinho smiling, wearing glasses and a black T-shirt" itemprop="image" fetchpriority="high"></div>
+          <p class="eyebrow" itemprop="jobTitle">Engineering Manager · Staff iOS Software Engineer</p>
+          <h1 id="en-name" class="hero-name"><span itemprop="name">João Pedro Coutinho</span></h1>
+          <p class="pronunciation"><span class="visually-hidden">Pronunciation: </span>[zhoo-OWN PEH-droo koo-CHEEN-yoo]</p>
+          <p class="hero-line"><span class="grad">Building iOS apps millions rely on.</span><br>Leading the people who build them.</p>
+          <p class="hero-intro">Nine years of iOS, two leading 30+ engineers, and a hands-on present in AI-assisted development.</p>
+          <p class="hero-loc" itemprop="address">Porto Alegre, RS, Brazil · Open to remote</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#en-contact">Get in touch</a>
+            <a class="btn btn-ghost" href="files/joao-pedro-coutinho-resume-en.pdf" download>Download résumé (PDF)</a>
+          </div>
+        </div>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </section>
+
+      <section class="stats-band" aria-labelledby="en-stats">
+        <h2 id="en-stats" class="visually-hidden">At a glance</h2>
+        <dl class="stats"><div class="stat reveal"><dt>years building iOS apps</dt><dd>9+</dd></div><div class="stat reveal"><dt>engineers managed</dt><dd>30+</dd></div><div class="stat reveal"><dt>global brands</dt><dd>3</dd></div><div class="stat reveal"><dt>languages spoken</dt><dd>5</dd></div></dl>
+      </section>
+
+      <section id="en-profile" class="section light" aria-labelledby="en-profile-h">
+        <div class="wrap">
+          <h2 id="en-profile-h" class="kicker">Profile</h2>
+          <p class="lead reveal">Technical depth and people leadership, in one person.</p>
+          <p class="summary reveal" itemprop="description">Software engineer with 9+ years of experience, focused on iOS, including 2 years as an Engineering Manager leading 30+ engineers (around 20 at a time). Tech lead and engineer on projects for international clients such as Disney+, ABC News and Intuit. Combines technical and people leadership: app architecture, UIKit-to-SwiftUI modernization, AI applied to software development, hiring, career development, and close work with stakeholders to turn business needs into technical solutions.</p>
+          <p class="seeking reveal"><strong>Looking for: Staff / Principal iOS Engineer, iOS Tech Lead or Engineering Manager roles — remote or Porto Alegre.</strong></p>
+        </div>
+      </section>
+
+      <section class="section clients-band" aria-labelledby="en-clients">
+        <div class="wrap">
+          <h2 id="en-clients" class="kicker">Trusted by</h2>
+          <p class="sub reveal">Clients and brands I have built for.</p>
+          <ul class="clients reveal" role="list"><li><ul class="clients-row" role="list"><li>Disney+</li><li>ABC News</li><li>Intuit</li></ul></li><li><ul class="clients-row" role="list"><li>Banco Mercantil</li><li>Agi</li></ul></li><li><ul class="clients-row" role="list"><li>Zaffari &amp; Bourbon</li><li>Grupo Pão de Açúcar</li><li>ABF</li><li>UFRGS</li></ul></li></ul>
+        </div>
+      </section>
+
+      <section id="en-projects" class="section" aria-labelledby="en-projects-h">
+        <div class="wrap">
+          <h2 id="en-projects-h" class="kicker">Selected projects</h2>
+          <p class="lead reveal">Work that shipped, and what it changed.</p>
+          <ul class="cards" role="list">
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">ArcTouch</p>
+            <h3 itemprop="name">AI harness templates for iOS</h3>
+            <p class="card-role">Staff Software Engineer</p>
+            <p itemprop="description">Rules, skills, agents and engineering-standards docs for new and existing iOS projects — cutting setup time and raising delivery quality.</p>
+            <ul class="chips" role="list"><li>AI agents</li><li>Developer experience</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">Intuit</p>
+            <h3 itemprop="name">Financial literacy app for college students</h3>
+            <p class="card-role">Tech Lead &amp; iOS Lead</p>
+            <p itemprop="description">Helps students gain confidence managing scholarships and loans. Architected from zero with Clean Swift and SwiftUI on a tight deadline; OpenAPI-generated networking sped up back-end integration.</p>
+            <ul class="chips" role="list"><li>SwiftUI</li><li>Clean Swift</li><li>OpenAPI</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">Disney+</p>
+            <h3 itemprop="name">Onboarding &amp; Identity</h3>
+            <p class="card-role">Staff iOS Engineer</p>
+            <p itemprop="description">Sign-in, sign-up and onboarding flows with a focus on the Home Tab. Migrated legacy UIKit to SwiftUI and instrumented analytics across a highly data-driven product.</p>
+            <ul class="chips" role="list"><li>SwiftUI</li><li>UIKit</li><li>Analytics</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">ABC News</p>
+            <h3 itemprop="name">ABC News app</h3>
+            <p class="card-role">Senior Software Engineer</p>
+            <p itemprop="description">Server-driven UI, live streaming and feeds, built alongside international client teams with a focus on performance and engagement.</p>
+            <ul class="chips" role="list"><li>Server-driven UI</li><li>Video</li><li>Performance</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">Agi</p>
+            <h3 itemprop="name">Declarative UI framework in UIKit</h3>
+            <p class="card-role">Software Engineer</p>
+            <p itemprop="description">Co-created a SwiftUI-style declarative framework on UIKit to enable a gradual, low-risk migration of a large codebase.</p>
+            <ul class="chips" role="list"><li>UIKit</li><li>Architecture</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">i9 Access</p>
+            <h3 itemprop="name">OCR for health devices</h3>
+            <p class="card-role">iOS Developer</p>
+            <p itemprop="description">Tesseract-based OCR framework reading measurements from health-device displays, used in white-label apps for chronic patients.</p>
+            <ul class="chips" role="list"><li>OCR</li><li>Health</li><li>iOS</li></ul>
+          </article>
+        </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="en-skills" class="section light" aria-labelledby="en-skills-h">
+        <div class="wrap">
+          <h2 id="en-skills-h" class="kicker">Skills</h2>
+          <p class="lead reveal">From the codebase to the boardroom.</p>
+          <div class="skills-grid">
+          <div class="skill-group reveal"><h3>Engineering</h3><ul class="chips" role="list"><li>Software architecture</li><li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>Clean Swift</li><li>OpenAPI</li><li>Server-driven UI</li><li>Analytics</li><li>Codebase modernization</li></ul></div>
+          <div class="skill-group reveal"><h3>Leadership &amp; management</h3><ul class="chips" role="list"><li>People management</li><li>Career development &amp; mentoring</li><li>Hiring &amp; onboarding</li><li>Leading other leaders</li><li>Scoping &amp; estimation</li></ul></div>
+          <div class="skill-group reveal"><h3>Artificial intelligence</h3><ul class="chips" role="list"><li>AI harnesses for development</li><li>Agents, rules &amp; skills</li><li>Engineering-standards docs</li></ul></div>
+          <div class="skill-group reveal"><h3>Business</h3><ul class="chips" role="list"><li>Client-facing work</li><li>Requirements gathering</li><li>Business-to-tech translation</li><li>Business development</li></ul></div>
+          </div>
+          <h3 class="langs-title reveal">Languages</h3>
+          <dl class="langs reveal"><div><dt>Portuguese</dt><dd>Native</dd></div><div><dt>English</dt><dd>Fluent</dd></div><div><dt>Spanish</dt><dd>Basic</dd></div><div><dt>German</dt><dd>Basic</dd></div><div><dt>Japanese</dt><dd>Beginner</dd></div></dl>
+        </div>
+      </section>
+
+      <section id="en-experience" class="section" aria-labelledby="en-experience-h">
+        <div class="wrap">
+          <h2 id="en-experience-h" class="kicker">Experience</h2>
+          <p class="lead reveal">A decade of shipping, then leading.</p>
+          <ol class="timeline" role="list">
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2026-08">Aug 2026</time> – Present</p>
+            <h3 itemprop="roleName">iOS Developer</h3>
+            <p class="job-org"><span itemprop="name">South System</span> <span class="sep" aria-hidden="true">·</span> <span class="job-client">Banco Mercantil</span></p>
+            <ul><li>Builds new features in the banking app as part of the Products &amp; Services team.</li><li>Works directly with product analysts, technical leadership and design.</li><li>Contributes to modernizing the codebase.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2024-05">May 2024</time> – <time datetime="2026-07">Jul 2026</time></p>
+            <h3 itemprop="roleName">Staff Software Engineer</h3>
+            <p class="job-org"><span itemprop="name">ArcTouch</span></p>
+            <h4>AI for iOS development · May 2026 – Jul 2026</h4><ul><li>Built AI harness templates for new and existing iOS projects, including rules, skills, agents and engineering-standards documentation.</li><li>Cut project setup time and improved delivery efficiency and quality.</li></ul><h4>Intuit — Tech Lead &amp; iOS Lead · Oct 2024 – May 2026</h4><ul><li>Led a financial literacy app for college students, designed to build their confidence in managing scholarships and loans.</li><li>Owned project scope with the client and drove effort estimates and team building.</li><li>Architected and set up the project with Clean Swift and SwiftUI, delivering a scalable codebase on a tight deadline.</li><li>Isolated the networking layer and adopted OpenAPI to speed up integration with the client's back end.</li><li>Worked with client stakeholders to define features and translate business needs into technical specifications.</li></ul><h4>Disney+ — Onboarding &amp; Identity team · May 2024 – Oct 2024</h4><ul><li>Built and maintained sign-in, sign-up and onboarding flows, with a focus on the Home Tab experience.</li><li>Modernized legacy UIKit code to SwiftUI.</li><li>Implemented analytics across screens of a highly data-driven product, partnering with product teams and the team that owned the analytics framework.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2022-07">Jul 2022</time> – <time datetime="2024-07">Jul 2024</time></p>
+            <h3 itemprop="roleName">Engineering Manager</h3>
+            <p class="job-org"><span itemprop="name">ArcTouch</span></p>
+            <ul><li>Managed 30+ iOS engineers over two years (about 20 at a time) with a focus on collaboration, performance and technical excellence.</li><li>Supported career growth through one-on-ones, feedback cycles, mentoring and development plans.</li><li>Served as technical and architecture lead and joined cross-department strategy meetings on product and business direction.</li><li>Led engineering hiring: redesigned the technical and behavioral interview stages, interview scripts, assessed skills and the target profile for current and future clients.</li><li>Ran onboarding for new hires.</li><li>Researched and evaluated new iOS frameworks and brought them to the team through talks and project proposals, building a culture of continuous learning.</li><li>Promoted engineering best practices and knowledge sharing across departments.</li><li>Co-led a company-wide restructuring of the operating model, coordinating managers from product, engineering, QA and design and merging each area's definitions into a single plan aligned with the leadership team.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2022-01">Jan 2022</time> – <time datetime="2022-07">Jul 2022</time></p>
+            <h3 itemprop="roleName">Senior Software Engineer</h3>
+            <p class="job-org"><span itemprop="name">ArcTouch</span> <span class="sep" aria-hidden="true">·</span> <span class="job-client">Disney (DMED) @ ABC News</span></p>
+            <ul><li>Built and maintained the ABC News app alongside international teams of client engineers and other consultancies.</li><li>Worked on server-driven UI, live streaming and feeds, focused on user experience, performance and engagement.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2021-02">Feb 2021</time> – <time datetime="2021-12">Dec 2021</time></p>
+            <h3 itemprop="roleName">Software Engineer II</h3>
+            <p class="job-org"><span itemprop="name">HypeFlame (Agi)</span></p>
+            <ul><li>Led the modernization of the app and its codebase as leader of the Innovation Squad.</li><li>Co-created a declarative UI framework in UIKit, modeled on SwiftUI, to enable a gradual migration.</li><li>Provided technical leadership and guidance as the team adopted the new technology and framework, and built new features with it.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2020-02">Feb 2020</time> – <time datetime="2021-02">Feb 2021</time></p>
+            <h3 itemprop="roleName">iOS Developer</h3>
+            <p class="job-org"><span itemprop="name">DX.CO (4All group)</span></p>
+            <ul><li>Bridged engineering teams and non-technical stakeholders, keeping communication clear and areas aligned.</li><li>Gathered and analyzed requirements to assess project feasibility.</li><li>Built and maintained client apps in entertainment, retail and real estate with cross-functional teams.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2019-06">Jun 2019</time> – <time datetime="2020-02">Feb 2020</time></p>
+            <h3 itemprop="roleName">iOS Developer</h3>
+            <p class="job-org"><span itemprop="name">4All</span></p>
+            <ul><li>Built and maintained apps for supermarket, retail and shopping mall chains in southern Brazil (Zaffari and Bourbon).</li><li>Created the app for the annual convention of ABF (Brazilian Franchising Association), boosting attendee engagement, event visibility and promotional features for investors.</li><li>Partnered with client stakeholders to deliver a user-experience-first solution.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2017-05">May 2017</time> – <time datetime="2019-05">May 2019</time></p>
+            <h3 itemprop="roleName">iOS, Android &amp; PHP Developer</h3>
+            <p class="job-org"><span itemprop="name">i9 Access</span></p>
+            <ul><li>iOS (Jan 2018 – May 2019): built an OCR framework with Tesseract to read measurements from health-device displays, improving data accuracy and reliability, and integrated it into the main apps. Maintained and evolved the white-label health app, gathered requirements with clients and executives, and represented engineering with stakeholders.</li><li>Android (Sep 2017 – Jan 2019): built and maintained a white-label app for monitoring vital signs of chronic patients (hypertension, diabetes, obesity). Supported a research project with a medical school, improving data collection efficiency and usability.</li><li>PHP (May 2017 – Aug 2017): maintained a data-scraping platform that analyzed news headlines and trends and monitored TV and radio for keywords, producing reports on politics, celebrities and sports. Handled client communication on improvements and new sources.</li></ul>
+          </article>
+        </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="en-education" class="section light" aria-labelledby="en-education-h">
+        <div class="wrap">
+          <h2 id="en-education-h" class="kicker">Education</h2>
+          <div class="edu reveal" itemprop="alumniOf" itemscope itemtype="https://schema.org/CollegeOrUniversity">
+            <h3>B.S. in Computer Engineering</h3>
+            <p><span itemprop="name">Federal University of Rio Grande do Sul (UFRGS)</span> · 2013 – 2019</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="en-contact" class="section contact" aria-labelledby="en-contact-h">
+        <div class="wrap">
+          <h2 id="en-contact-h" class="contact-title reveal"><span class="grad">Let's build something great.</span></h2>
+          <p class="sub reveal">Hiring for iOS, mobile leadership or AI-assisted engineering? I reply to every message.</p>
+          <ul class="contact-links reveal" role="list">
+            <li><a href="mailto:jpscoutinho94@gmail.com" itemprop="email"><span class="cl-label">Email</span> jpscoutinho94@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/jotacoutinho/" rel="me noopener" target="_blank" itemprop="sameAs"><span class="cl-label">LinkedIn</span> /in/jotacoutinho<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a href="https://github.com/jotacoutinho" rel="me noopener" target="_blank" itemprop="sameAs"><span class="cl-label">GitHub</span> @jotacoutinho<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
+          <a class="btn btn-primary reveal" href="files/joao-pedro-coutinho-resume-en.pdf" download>Download résumé (PDF)</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 João Pedro Coutinho. Built with plain HTML, CSS and JavaScript. Machine-readable profile: <a href="resume.json">resume.json</a> · <a href="llms.txt">llms.txt</a></p>
+    </footer>
+  </div>
+
+  <div class="lang-block" data-lang-block="pt" lang="pt-BR">
+    <a class="skip-link" href="#pt-main">Pular para o conteúdo principal</a>
+    <header class="site-header">
+      <nav aria-label="Principal">
+        <a class="brand" href="#pt-top">Jota Coutinho</a>
+        <ul class="nav-links" role="list"><li><a href="#pt-profile">Perfil</a></li><li><a href="#pt-projects">Projetos</a></li><li><a href="#pt-skills">Competências</a></li><li><a href="#pt-experience">Experiência</a></li><li><a href="#pt-education">Formação</a></li><li><a href="#pt-contact">Contato</a></li></ul>
+      </nav>
+    </header>
+
+    <main id="pt-main" tabindex="-1" itemscope itemtype="https://schema.org/Person">
+      <section class="hero" id="pt-top" aria-labelledby="pt-name">
+        <div class="hero-inner">
+          <div class="avatar"><img src="images/avatar-320.webp" srcset="images/avatar-320.webp 1x, images/avatar-640.webp 2x" width="320" height="360" alt="Foto de João Pedro Coutinho, sorrindo, de óculos e camiseta preta" itemprop="image" fetchpriority="high"></div>
+          <p class="eyebrow" itemprop="jobTitle">Engineering Manager · Staff iOS Software Engineer</p>
+          <h1 id="pt-name" class="hero-name"><span itemprop="name">João Pedro Coutinho</span></h1>
+          <p class="pronunciation"><span class="visually-hidden">Pronúncia: </span>[zhoo-OWN PEH-droo koo-CHEEN-yoo]</p>
+          <p class="hero-line"><span class="grad">Construo apps iOS usados por milhões.</span><br>E lidero as pessoas que os constroem.</p>
+          <p class="hero-intro">Nove anos de iOS, dois liderando mais de 30 engenheiros e um presente mão na massa em desenvolvimento com IA.</p>
+          <p class="hero-loc" itemprop="address">Porto Alegre, RS, Brasil · Aberto a remoto</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#pt-contact">Entre em contato</a>
+            <a class="btn btn-ghost" href="files/joao-pedro-coutinho-curriculo-pt.pdf" download>Baixar currículo (PDF)</a>
+          </div>
+        </div>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </section>
+
+      <section class="stats-band" aria-labelledby="pt-stats">
+        <h2 id="pt-stats" class="visually-hidden">Em números</h2>
+        <dl class="stats"><div class="stat reveal"><dt>anos desenvolvendo apps iOS</dt><dd>9+</dd></div><div class="stat reveal"><dt>engenheiros liderados</dt><dd>30+</dd></div><div class="stat reveal"><dt>marcas globais</dt><dd>3</dd></div><div class="stat reveal"><dt>idiomas</dt><dd>5</dd></div></dl>
+      </section>
+
+      <section id="pt-profile" class="section light" aria-labelledby="pt-profile-h">
+        <div class="wrap">
+          <h2 id="pt-profile-h" class="kicker">Perfil</h2>
+          <p class="lead reveal">Profundidade técnica e liderança de pessoas, na mesma pessoa.</p>
+          <p class="summary reveal" itemprop="description">Engenheiro de software com mais de 9 anos de experiência, com foco em iOS, incluindo 2 anos como Engineering Manager liderando mais de 30 engenheiros (cerca de 20 por vez). Tech lead e engenheiro em projetos para clientes internacionais como Disney+, ABC News e Intuit. Une liderança técnica e de pessoas: arquitetura de apps, modernização de UIKit para SwiftUI, IA aplicada ao desenvolvimento de software, contratação, desenvolvimento de carreira e trabalho próximo a stakeholders para transformar necessidades de negócio em soluções técnicas.</p>
+          <p class="seeking reveal"><strong>Busco: posições de Staff / Principal iOS Engineer, iOS Tech Lead ou Engineering Manager — remoto ou Porto Alegre.</strong></p>
+        </div>
+      </section>
+
+      <section class="section clients-band" aria-labelledby="pt-clients">
+        <div class="wrap">
+          <h2 id="pt-clients" class="kicker">Clientes</h2>
+          <p class="sub reveal">Marcas e clientes para quem construí produtos.</p>
+          <ul class="clients reveal" role="list"><li><ul class="clients-row" role="list"><li>Disney+</li><li>ABC News</li><li>Intuit</li></ul></li><li><ul class="clients-row" role="list"><li>Banco Mercantil</li><li>Agi</li></ul></li><li><ul class="clients-row" role="list"><li>Zaffari &amp; Bourbon</li><li>Grupo Pão de Açúcar</li><li>ABF</li><li>UFRGS</li></ul></li></ul>
+        </div>
+      </section>
+
+      <section id="pt-projects" class="section" aria-labelledby="pt-projects-h">
+        <div class="wrap">
+          <h2 id="pt-projects-h" class="kicker">Projetos em destaque</h2>
+          <p class="lead reveal">Trabalhos entregues, e o que mudaram.</p>
+          <ul class="cards" role="list">
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">ArcTouch</p>
+            <h3 itemprop="name">Templates de harness de IA para iOS</h3>
+            <p class="card-role">Staff Software Engineer</p>
+            <p itemprop="description">Regras, skills, agentes e documentação de padrões de engenharia para projetos iOS novos e existentes — menos tempo de setup e mais qualidade nas entregas.</p>
+            <ul class="chips" role="list"><li>Agentes de IA</li><li>Developer experience</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">Intuit</p>
+            <h3 itemprop="name">App de educação financeira para universitários</h3>
+            <p class="card-role">Tech Lead e iOS Lead</p>
+            <p itemprop="description">Ajuda estudantes a ganhar confiança para gerir bolsas e empréstimos. Arquitetado do zero com Clean Swift e SwiftUI em prazo apertado; networking gerado com OpenAPI acelerou a integração com o back-end.</p>
+            <ul class="chips" role="list"><li>SwiftUI</li><li>Clean Swift</li><li>OpenAPI</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">Disney+</p>
+            <h3 itemprop="name">Onboarding e Identidade</h3>
+            <p class="card-role">Staff iOS Engineer</p>
+            <p itemprop="description">Fluxos de login, cadastro e onboarding com foco na Home Tab. Migração de UIKit legado para SwiftUI e analytics em um produto fortemente orientado a dados.</p>
+            <ul class="chips" role="list"><li>SwiftUI</li><li>UIKit</li><li>Analytics</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">ABC News</p>
+            <h3 itemprop="name">App ABC News</h3>
+            <p class="card-role">Engenheiro de Software Sênior</p>
+            <p itemprop="description">Server-driven UI, transmissão ao vivo e feeds, com times internacionais do cliente e foco em performance e engajamento.</p>
+            <ul class="chips" role="list"><li>Server-driven UI</li><li>Vídeo</li><li>Performance</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">Agi</p>
+            <h3 itemprop="name">Framework declarativo de UI em UIKit</h3>
+            <p class="card-role">Engenheiro de Software</p>
+            <p itemprop="description">Cocriação de um framework declarativo no estilo SwiftUI sobre UIKit, permitindo uma migração gradual e de baixo risco.</p>
+            <ul class="chips" role="list"><li>UIKit</li><li>Arquitetura</li></ul>
+          </article>
+        </li>
+        <li class="card reveal">
+          <article itemscope itemtype="https://schema.org/CreativeWork">
+            <p class="card-client" itemprop="sourceOrganization">i9 Access</p>
+            <h3 itemprop="name">OCR para dispositivos de saúde</h3>
+            <p class="card-role">Desenvolvedor iOS</p>
+            <p itemprop="description">Framework de OCR com Tesseract que lê medições de displays de dispositivos de saúde, usado em apps white-label para pacientes crônicos.</p>
+            <ul class="chips" role="list"><li>OCR</li><li>Saúde</li><li>iOS</li></ul>
+          </article>
+        </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="pt-skills" class="section light" aria-labelledby="pt-skills-h">
+        <div class="wrap">
+          <h2 id="pt-skills-h" class="kicker">Competências</h2>
+          <p class="lead reveal">Do código à mesa de decisão.</p>
+          <div class="skills-grid">
+          <div class="skill-group reveal"><h3>Engenharia</h3><ul class="chips" role="list"><li>Arquitetura de software</li><li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>Clean Swift</li><li>OpenAPI</li><li>Server-driven UI</li><li>Analytics</li><li>Modernização de código</li></ul></div>
+          <div class="skill-group reveal"><h3>Liderança e gestão</h3><ul class="chips" role="list"><li>Gestão de pessoas</li><li>Desenvolvimento de carreira e mentoria</li><li>Contratação e onboarding</li><li>Liderança de líderes</li><li>Escopo e estimativas</li></ul></div>
+          <div class="skill-group reveal"><h3>Inteligência artificial</h3><ul class="chips" role="list"><li>Harnesses de IA para desenvolvimento</li><li>Agentes, regras e skills</li><li>Documentação de padrões de engenharia</li></ul></div>
+          <div class="skill-group reveal"><h3>Negócios</h3><ul class="chips" role="list"><li>Relacionamento com clientes</li><li>Levantamento de requisitos</li><li>Tradução de negócio para tecnologia</li><li>Desenvolvimento de negócios</li></ul></div>
+          </div>
+          <h3 class="langs-title reveal">Idiomas</h3>
+          <dl class="langs reveal"><div><dt>Português</dt><dd>Nativo</dd></div><div><dt>Inglês</dt><dd>Fluente</dd></div><div><dt>Espanhol</dt><dd>Básico</dd></div><div><dt>Alemão</dt><dd>Básico</dd></div><div><dt>Japonês</dt><dd>Iniciante</dd></div></dl>
+        </div>
+      </section>
+
+      <section id="pt-experience" class="section" aria-labelledby="pt-experience-h">
+        <div class="wrap">
+          <h2 id="pt-experience-h" class="kicker">Experiência</h2>
+          <p class="lead reveal">Uma década entregando, e depois liderando.</p>
+          <ol class="timeline" role="list">
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2026-08">Ago 2026</time> – Atual</p>
+            <h3 itemprop="roleName">Desenvolvedor iOS</h3>
+            <p class="job-org"><span itemprop="name">South System</span> <span class="sep" aria-hidden="true">·</span> <span class="job-client">Banco Mercantil</span></p>
+            <ul><li>Desenvolve novas funcionalidades no app do banco no time de Produtos e Serviços.</li><li>Trabalha diretamente com analistas de produto, liderança técnica e design.</li><li>Contribui para a modernização do código.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2024-05">Mai 2024</time> – <time datetime="2026-07">Jul 2026</time></p>
+            <h3 itemprop="roleName">Staff Software Engineer</h3>
+            <p class="job-org"><span itemprop="name">ArcTouch</span></p>
+            <h4>IA para desenvolvimento iOS · Mai 2026 – Jul 2026</h4><ul><li>Criou templates de harness de IA para projetos iOS novos e existentes, incluindo regras, skills, agentes e documentação de padrões de engenharia.</li><li>Reduziu o tempo de setup de projetos e aumentou a eficiência e a qualidade das entregas.</li></ul><h4>Intuit — Tech Lead e iOS Lead · Out 2024 – Mai 2026</h4><ul><li>Liderou um app de educação financeira para universitários, criado para dar confiança na gestão de bolsas e empréstimos.</li><li>Responsável pelo escopo junto ao cliente, estimativas de esforço e formação do time.</li><li>Arquitetou e estruturou o projeto com Clean Swift e SwiftUI, entregando uma base escalável em prazo apertado.</li><li>Isolou a camada de rede e adotou OpenAPI para acelerar a integração com o back-end do cliente.</li><li>Trabalhou com stakeholders do cliente para definir funcionalidades e traduzir necessidades de negócio em especificações técnicas.</li></ul><h4>Disney+ — Time de Onboarding e Identidade · Mai 2024 – Out 2024</h4><ul><li>Desenvolveu e manteve fluxos de login, cadastro e onboarding, com foco na experiência da Home Tab.</li><li>Modernizou código UIKit legado para SwiftUI.</li><li>Implementou analytics em telas de um produto fortemente orientado a dados, em parceria com times de produto e o time dono do framework de analytics.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2022-07">Jul 2022</time> – <time datetime="2024-07">Jul 2024</time></p>
+            <h3 itemprop="roleName">Engineering Manager</h3>
+            <p class="job-org"><span itemprop="name">ArcTouch</span></p>
+            <ul><li>Liderou mais de 30 engenheiros iOS em dois anos (cerca de 20 por vez), com foco em colaboração, performance e excelência técnica.</li><li>Apoiou o crescimento de carreira com one-on-ones, ciclos de feedback, mentoria e planos de desenvolvimento.</li><li>Atuou como líder técnico e de arquitetura e participou de reuniões estratégicas entre departamentos sobre produto e negócio.</li><li>Liderou a contratação de engenharia: redesenhou as etapas de entrevista técnica e comportamental, roteiros, avaliação de competências e o perfil-alvo para clientes atuais e futuros.</li><li>Conduziu o onboarding de novos contratados.</li><li>Pesquisou e avaliou novos frameworks iOS e os levou ao time por meio de palestras e propostas, construindo uma cultura de aprendizado contínuo.</li><li>Promoveu boas práticas de engenharia e compartilhamento de conhecimento entre departamentos.</li><li>Co-liderou a reestruturação do modelo operacional da empresa, coordenando gestores de produto, engenharia, QA e design e unificando as definições de cada área em um plano alinhado com a liderança.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2022-01">Jan 2022</time> – <time datetime="2022-07">Jul 2022</time></p>
+            <h3 itemprop="roleName">Engenheiro de Software Sênior</h3>
+            <p class="job-org"><span itemprop="name">ArcTouch</span> <span class="sep" aria-hidden="true">·</span> <span class="job-client">Disney (DMED) @ ABC News</span></p>
+            <ul><li>Desenvolveu e manteve o app ABC News junto a times internacionais de engenheiros do cliente e outras consultorias.</li><li>Trabalhou com server-driven UI, transmissão ao vivo e feeds, com foco em experiência do usuário, performance e engajamento.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2021-02">Fev 2021</time> – <time datetime="2021-12">Dez 2021</time></p>
+            <h3 itemprop="roleName">Engenheiro de Software II</h3>
+            <p class="job-org"><span itemprop="name">HypeFlame (Agi)</span></p>
+            <ul><li>Liderou a modernização do app e do código como líder do Squad de Inovação.</li><li>Cocriou um framework declarativo de UI em UIKit, inspirado no SwiftUI, para permitir uma migração gradual.</li><li>Deu liderança e orientação técnica na adoção da nova tecnologia e framework, e desenvolveu novas funcionalidades com eles.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2020-02">Fev 2020</time> – <time datetime="2021-02">Fev 2021</time></p>
+            <h3 itemprop="roleName">Desenvolvedor iOS</h3>
+            <p class="job-org"><span itemprop="name">DX.CO (grupo 4All)</span></p>
+            <ul><li>Fez a ponte entre times de engenharia e stakeholders não técnicos, mantendo comunicação clara e áreas alinhadas.</li><li>Levantou e analisou requisitos para avaliar a viabilidade de projetos.</li><li>Desenvolveu e manteve apps de clientes de entretenimento, varejo e imobiliário com times multidisciplinares.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2019-06">Jun 2019</time> – <time datetime="2020-02">Fev 2020</time></p>
+            <h3 itemprop="roleName">Desenvolvedor iOS</h3>
+            <p class="job-org"><span itemprop="name">4All</span></p>
+            <ul><li>Desenvolveu e manteve apps para redes de supermercados, varejo e shopping centers do sul do Brasil (Zaffari e Bourbon).</li><li>Criou o app da convenção anual da ABF (Associação Brasileira de Franchising), aumentando engajamento, visibilidade do evento e recursos promocionais para investidores.</li><li>Trabalhou com stakeholders do cliente para entregar uma solução centrada na experiência do usuário.</li></ul>
+          </article>
+        </li>
+        <li class="job reveal">
+          <article class="h-event" itemscope itemtype="https://schema.org/OrganizationRole">
+            <p class="job-period"><time datetime="2017-05">Mai 2017</time> – <time datetime="2019-05">Mai 2019</time></p>
+            <h3 itemprop="roleName">Desenvolvedor iOS, Android e PHP</h3>
+            <p class="job-org"><span itemprop="name">i9 Access</span></p>
+            <ul><li>iOS (Jan 2018 – Mai 2019): criou um framework de OCR com Tesseract para ler medições de displays de dispositivos de saúde, melhorando a precisão dos dados, e o integrou aos apps principais. Manteve e evoluiu o app white-label de saúde, levantou requisitos com clientes e executivos e representou a engenharia junto a stakeholders.</li><li>Android (Set 2017 – Jan 2019): desenvolveu e manteve um app white-label de monitoramento de sinais vitais de pacientes crônicos (hipertensão, diabetes, obesidade). Apoiou um projeto de pesquisa com uma faculdade de medicina, melhorando a coleta de dados e a usabilidade.</li><li>PHP (Mai 2017 – Ago 2017): manteve uma plataforma de coleta de dados que analisava manchetes e tendências e monitorava TV e rádio por palavras-chave, gerando relatórios sobre política, celebridades e esportes. Cuidou da comunicação com clientes sobre melhorias e novas fontes.</li></ul>
+          </article>
+        </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="pt-education" class="section light" aria-labelledby="pt-education-h">
+        <div class="wrap">
+          <h2 id="pt-education-h" class="kicker">Formação</h2>
+          <div class="edu reveal" itemprop="alumniOf" itemscope itemtype="https://schema.org/CollegeOrUniversity">
+            <h3>Bacharelado em Engenharia de Computação</h3>
+            <p><span itemprop="name">Universidade Federal do Rio Grande do Sul (UFRGS)</span> · 2013 – 2019</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="pt-contact" class="section contact" aria-labelledby="pt-contact-h">
+        <div class="wrap">
+          <h2 id="pt-contact-h" class="contact-title reveal"><span class="grad">Vamos construir algo incrível.</span></h2>
+          <p class="sub reveal">Contratando para iOS, liderança mobile ou engenharia com IA? Respondo todas as mensagens.</p>
+          <ul class="contact-links reveal" role="list">
+            <li><a href="mailto:jpscoutinho94@gmail.com" itemprop="email"><span class="cl-label">E-mail</span> jpscoutinho94@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/jotacoutinho/" rel="me noopener" target="_blank" itemprop="sameAs"><span class="cl-label">LinkedIn</span> /in/jotacoutinho<span class="visually-hidden"> (abre em nova aba)</span></a></li>
+            <li><a href="https://github.com/jotacoutinho" rel="me noopener" target="_blank" itemprop="sameAs"><span class="cl-label">GitHub</span> @jotacoutinho<span class="visually-hidden"> (abre em nova aba)</span></a></li>
+          </ul>
+          <a class="btn btn-primary reveal" href="files/joao-pedro-coutinho-curriculo-pt.pdf" download>Baixar currículo (PDF)</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 João Pedro Coutinho. Feito com HTML, CSS e JavaScript puros. Perfil legível por máquinas: <a href="resume.json">resume.json</a> · <a href="llms.txt">llms.txt</a></p>
+    </footer>
+  </div>
+  <p class="visually-hidden" aria-live="polite" id="live"></p>
+  <script src="main.js" defer></script>
 </body>
 </html>

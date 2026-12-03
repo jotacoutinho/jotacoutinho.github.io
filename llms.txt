@@ -1,0 +1,87 @@
+# João Pedro Coutinho (Jota Coutinho)
+
+> Engineering Manager · Staff iOS Software Engineer. Software engineer with 9+ years of experience, focused on iOS, including 2 years as an Engineering Manager leading 30+ engineers (around 20 at a time). Tech lead and engineer on projects for international clients such as Disney+, ABC News and Intuit. Combines technical and people leadership: app architecture, UIKit-to-SwiftUI modernization, AI applied to software development, hiring, career development, and close work with stakeholders to turn business needs into technical solutions.
+
+Looking for: Staff / Principal iOS Engineer, iOS Tech Lead or Engineering Manager roles — remote or Porto Alegre.
+
+- Location: Porto Alegre, RS, Brazil (open to remote)
+- Email: jpscoutinho94@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jotacoutinho/
+- GitHub: https://github.com/jotacoutinho
+- Clients: Disney+, ABC News, Intuit, Banco Mercantil, Agi, Zaffari & Bourbon, Grupo Pão de Açúcar, ABF, UFRGS
+
+## Machine-readable data
+- [JSON Resume](https://jotacoutinho.github.io/resume.json): full structured résumé
+- [Résumé PDF (English)](https://jotacoutinho.github.io/files/joao-pedro-coutinho-resume-en.pdf)
+- [Currículo PDF (Português)](https://jotacoutinho.github.io/files/joao-pedro-coutinho-curriculo-pt.pdf)
+
+## Experience
+### iOS Developer — South System (Banco Mercantil) · Aug 2026 – Present
+- Builds new features in the banking app as part of the Products & Services team.
+- Works directly with product analysts, technical leadership and design.
+- Contributes to modernizing the codebase.
+
+### Staff Software Engineer — ArcTouch · May 2024 – Jul 2026
+- **AI for iOS development · May 2026 – Jul 2026**
+- Built AI harness templates for new and existing iOS projects, including rules, skills, agents and engineering-standards documentation.
+- Cut project setup time and improved delivery efficiency and quality.
+- **Intuit — Tech Lead & iOS Lead · Oct 2024 – May 2026**
+- Led a financial literacy app for college students, designed to build their confidence in managing scholarships and loans.
+- Owned project scope with the client and drove effort estimates and team building.
+- Architected and set up the project with Clean Swift and SwiftUI, delivering a scalable codebase on a tight deadline.
+- Isolated the networking layer and adopted OpenAPI to speed up integration with the client's back end.
+- Worked with client stakeholders to define features and translate business needs into technical specifications.
+- **Disney+ — Onboarding & Identity team · May 2024 – Oct 2024**
+- Built and maintained sign-in, sign-up and onboarding flows, with a focus on the Home Tab experience.
+- Modernized legacy UIKit code to SwiftUI.
+- Implemented analytics across screens of a highly data-driven product, partnering with product teams and the team that owned the analytics framework.
+
+### Engineering Manager — ArcTouch · Jul 2022 – Jul 2024
+- Managed 30+ iOS engineers over two years (about 20 at a time) with a focus on collaboration, performance and technical excellence.
+- Supported career growth through one-on-ones, feedback cycles, mentoring and development plans.
+- Served as technical and architecture lead and joined cross-department strategy meetings on product and business direction.
+- Led engineering hiring: redesigned the technical and behavioral interview stages, interview scripts, assessed skills and the target profile for current and future clients.
+- Ran onboarding for new hires.
+- Researched and evaluated new iOS frameworks and brought them to the team through talks and project proposals, building a culture of continuous learning.
+- Promoted engineering best practices and knowledge sharing across departments.
+- Co-led a company-wide restructuring of the operating model, coordinating managers from product, engineering, QA and design and merging each area's definitions into a single plan aligned with the leadership team.
+
+### Senior Software Engineer — ArcTouch (Disney (DMED) @ ABC News) · Jan 2022 – Jul 2022
+- Built and maintained the ABC News app alongside international teams of client engineers and other consultancies.
+- Worked on server-driven UI, live streaming and feeds, focused on user experience, performance and engagement.
+
+### Software Engineer II — HypeFlame (Agi) · Feb 2021 – Dec 2021
+- Led the modernization of the app and its codebase as leader of the Innovation Squad.
+- Co-created a declarative UI framework in UIKit, modeled on SwiftUI, to enable a gradual migration.
+- Provided technical leadership and guidance as the team adopted the new technology and framework, and built new features with it.
+
+### iOS Developer — DX.CO (4All group) · Feb 2020 – Feb 2021
+- Bridged engineering teams and non-technical stakeholders, keeping communication clear and areas aligned.
+- Gathered and analyzed requirements to assess project feasibility.
+- Built and maintained client apps in entertainment, retail and real estate with cross-functional teams.
+
+### iOS Developer — 4All · Jun 2019 – Feb 2020
+- Built and maintained apps for supermarket, retail and shopping mall chains in southern Brazil (Zaffari and Bourbon).
+- Created the app for the annual convention of ABF (Brazilian Franchising Association), boosting attendee engagement, event visibility and promotional features for investors.
+- Partnered with client stakeholders to deliver a user-experience-first solution.
+
+### iOS, Android & PHP Developer — i9 Access · May 2017 – May 2019
+- iOS (Jan 2018 – May 2019): built an OCR framework with Tesseract to read measurements from health-device displays, improving data accuracy and reliability, and integrated it into the main apps. Maintained and evolved the white-label health app, gathered requirements with clients and executives, and represented engineering with stakeholders.
+- Android (Sep 2017 – Jan 2019): built and maintained a white-label app for monitoring vital signs of chronic patients (hypertension, diabetes, obesity). Supported a research project with a medical school, improving data collection efficiency and usability.
+- PHP (May 2017 – Aug 2017): maintained a data-scraping platform that analyzed news headlines and trends and monitored TV and radio for keywords, producing reports on politics, celebrities and sports. Handled client communication on improvements and new sources.
+
+## Skills
+- Engineering: Software architecture, Swift, SwiftUI, UIKit, Clean Swift, OpenAPI, Server-driven UI, Analytics, Codebase modernization
+- Leadership & management: People management, Career development & mentoring, Hiring & onboarding, Leading other leaders, Scoping & estimation
+- Artificial intelligence: AI harnesses for development, Agents, rules & skills, Engineering-standards docs
+- Business: Client-facing work, Requirements gathering, Business-to-tech translation, Business development
+
+## Education
+- B.S. in Computer Engineering, Federal University of Rio Grande do Sul (UFRGS), 2013 – 2019
+
+## Languages
+- Portuguese: Native
+- English: Fluent
+- Spanish: Basic
+- German: Basic
+- Japanese: Beginner

@@ -1,0 +1,12 @@
+{
+  "name": "jotacoutinho.github.io",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal professional website of João Pedro (Jota) Coutinho",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "start": "npm run build && npx --yes serve -l 4173 ."
+  },
+  "license": "MIT"
+}

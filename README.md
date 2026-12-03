@@ -1,59 +1,22 @@
-# Jota Coutinho – Personal Landing Page
+# João Pedro (Jota) Coutinho — personal site
 
-Welcome to my personal landing page.
+Live at https://jotacoutinho.github.io/ · plain HTML, CSS and JavaScript, built by a small Node script, hosted on GitHub Pages.
 
-This site serves as a hub for my projects, thoughts, and contact information.
+## Editing
+All text (English and Portuguese) lives in `src/content.mjs`. After editing:
 
-## 🚀 About Me
+```
+npm run build   # regenerates index.html, resume.json, llms.txt, sitemap.xml, robots.txt
+npm start       # build + serve at http://localhost:4173
+```
 
-Hi there! I’m Jota Coutinho — a passionate software engineer, engineering manager, and lifelong learner.
+Commit the generated files: GitHub Pages serves the repository root as is.
 
-I build things, solve problems, and enjoy exploring new technologies.
+## What's in it
+- **Bilingual EN / PT**: both languages are rendered into the HTML; the visible one follows `?lang=`, the saved choice, then the device language.
+- **For AI recruiters and crawlers**: semantic HTML, schema.org `Person` JSON-LD and microdata, `resume.json` (JSON Resume schema), `llms.txt`, hreflang and sitemap.
+- **Accessibility (WCAG 2.2 AA)**: AA+ contrast, skip link, landmarks and heading order, 44px targets, visible focus, `prefers-reduced-motion` plus a manual motion toggle, forced-colors support, and no content hidden behind animation without JS.
+- Résumé PDFs are in `files/`.
 
-## 📂 What’s On This Site
-
-Home – A quick overview of who I am and what I’m working on.
-
-Contact – How to reach me (email, social links, etc).
-
-### 🛠 Tech Stack & Setup
-
-- This site is built using Flutter.
-
-- GitHub Pages for hosting
-
-- Responsive design to look good on desktop & mobile
-
-## 🎯 Future Plans
-
-- Add a Portfolio section with demos and case studies
-
-- Create Blog with deeper technical posts and tutorials
-
-- Improve site performance and accessibility
-
-- Add dark mode / theming options
-
-- Explore internationalization (i18n) for a broader audience
-
-## 📬 Get in Touch
-
-Feel free to connect:
-
-Email: jpscoutinho94@gmail.com
-
-LinkedIn: https://www.linkedin.com/in/jotacoutinho/
-
-GitHub: github.com/jotacoutinho
-
-Or use the contact form on this landing page
-
-## 📄 License
-
-This site (and its code) is licensed under the MIT License
- — feel free to reuse, adapt, and learn!
-
-Thank you for visiting!
-I hope you find something inspiring here, and if you'd like to chat or collaborate — just drop me a message.
-
-— Jota
+## License
+MIT
