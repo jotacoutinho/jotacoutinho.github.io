@@ -175,7 +175,7 @@ const jsonLd = {
     description: en.summary,
     email: `mailto:${site.email}`,
     url: site.url,
-    image: site.url + 'images/avatar-320.png',
+    image: site.url + 'images/og-card.jpg',
     sameAs: [site.linkedin, site.github],
     address: { '@type': 'PostalAddress', addressLocality: site.location.city, addressRegion: site.location.region, addressCountry: site.location.countryCode },
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Universidade Federal do Rio Grande do Sul (UFRGS)' },
@@ -264,13 +264,24 @@ const html = `<!DOCTYPE html>
   <link rel="alternate" type="text/plain" href="llms.txt" title="LLM-friendly profile">
   <meta name="theme-color" content="#000000">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="${esc(en.title)}">
-  <meta property="og:description" content="${esc(en.description)}">
+  <meta property="og:site_name" content="Jota Coutinho">
+  <meta property="og:title" content="João Pedro Coutinho · Staff iOS Engineer &amp; Engineering Manager">
+  <meta property="og:description" content="9+ years building iOS apps for Disney+, ABC News and Intuit. Led 30+ engineers. Swift, SwiftUI, architecture and AI-assisted development. Open to new roles.">
   <meta property="og:url" content="${site.url}">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
-  <meta property="og:image" content="${site.url}images/avatar-320.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="profile:first_name" content="João Pedro">
+  <meta property="profile:last_name" content="Coutinho">
+  <meta property="og:image" content="${site.url}images/og-card.jpg">
+  <meta property="og:image:secure_url" content="${site.url}images/og-card.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="João Pedro Coutinho, Engineering Manager and Staff iOS Engineer: 9+ years of iOS, led 30+ engineers, Disney+, ABC News, Intuit">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="João Pedro Coutinho · Staff iOS Engineer &amp; Engineering Manager">
+  <meta name="twitter:description" content="9+ years building iOS apps for Disney+, ABC News and Intuit. Led 30+ engineers. Open to new roles.">
+  <meta name="twitter:image" content="${site.url}images/og-card.jpg">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <link rel="manifest" href="manifest.json">
